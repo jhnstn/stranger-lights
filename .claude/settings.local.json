@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(python -c \"from upside_down import config, characters, presence, rag, llm; print\\(''All imports OK''\\)\")",
+      "Bash(ollama list:*)",
+      "Read(//usr/local/bin/**)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(brew install:*)",
+      "Bash(brew services:*)",
+      "Bash(ollama --version)",
+      "Bash(ollama pull:*)",
+      "Bash(ollama run:*)",
+      "Bash(timeout 60 python -m upside_down)",
+      "Bash(python -c \"from upside_down import config; print\\(''config OK''\\)\")",
+      "Bash(timeout 120 python -m upside_down)",
+      "Bash(printf \"hello is anyone there\\\\nwho is this\\\\nare you okay\\\\n\")",
+      "Bash(env)",
+      "Bash(python -c \"import os; print\\({k:v for k,v in os.environ.items\\(\\) if ''proxy'' in k.lower\\(\\) or ''PROXY'' in k}\\)\")",
+      "Bash(python -c \"from upside_down.cli import run; print\\(''import OK''\\)\")",
+      "Bash(brew uninstall:*)"
+    ]
+  }
+}
